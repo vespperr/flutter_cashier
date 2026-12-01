@@ -1,0 +1,424 @@
+{
+  "@@locale": "en",
+  "appTitle": "Market POS",
+  "navSell": "SELL",
+  "navProducts": "PRODUCTS",
+  "navReports": "REPORTS",
+  "navMore": "More",
+  "sellTitle": "Sell",
+  "sellPhaseNotice": "Phase 0 foundation ready. Sell screen & scan-to-add will be built in Phase 2.",
+  "productsTitle": "Products",
+  "productsPhaseNotice": "Phase 0 database & seed products ready. Full catalog management will be built in Phase 1.",
+  "reportsTitle": "Reports",
+  "reportsPhaseNotice": "Phase 0 foundation ready. Reports & dashboards will be built in Phase 9.",
+  "moreTitle": "Admin & Settings",
+  "moreSubtitle": "Visible to admin only. Advanced modules open in later phases.",
+  "adminOnlyNotice": "Admin access required for More menu.",
+  "languageLabel": "Language",
+  "languageEnglish": "English (LTR)",
+  "languageKurdish": "Sorani Kurdish (RTL)",
+  "themeLabel": "Theme",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "activeRoleLabel": "Active Role",
+  "roleAdmin": "Admin",
+  "roleCashier": "Cashier",
+  "switchToAdmin": "Switch to Admin",
+  "switchToCashier": "Switch to Cashier",
+  "databaseOverviewTitle": "Local Database Ready",
+  "productsCountLabel": "Demo Products",
+  "categoriesCountLabel": "Categories",
+  "customersCountLabel": "Customers",
+  "suppliersCountLabel": "Suppliers",
+  "stockMovementsCountLabel": "Stock Movements",
+  "settingsCountLabel": "Settings",
+  "shopNameLabel": "Shop Name",
+  "layoutDirectionLabel": "Direction",
+  "directionLtr": "LTR",
+  "directionRtl": "RTL",
+  "upcomingModulesTitle": "Admin Modules (Upcoming Phases)",
+  "moduleCustomers": "Customers & Credit (Phase 5)",
+  "moduleSuppliers": "Suppliers & Purchases (Phase 6)",
+  "moduleStockControl": "Stock Control (Phase 7)",
+  "moduleShifts": "Shifts & Cash (Phase 8)",
+  "moduleUsers": "Users & PIN Security (Phase 10)",
+  "moduleBackup": "Backup & Restore (Phase 10)",
+  "moduleSync": "Sync Service (Phase 11)",
+  "errorLoadingData": "Could not load local data: {details}",
+  "@errorLoadingData": {
+    "placeholders": {
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "retry": "Retry",
+  "scanOrSearchProductsHint": "Scan barcode or search name",
+  "addProduct": "ADD PRODUCT",
+  "cameraScan": "SCAN",
+  "filterAll": "All",
+  "filterLowStock": "Low stock",
+  "filterNoBarcode": "No barcode",
+  "filterActive": "Active",
+  "filterInactive": "Inactive",
+  "allCategories": "All categories",
+  "categoriesTitle": "Categories",
+  "bulkPriceEditTitle": "Bulk Price Edit",
+  "importExportTitle": "Import / Export",
+  "duplicateCleanupTitle": "Duplicate Cleanup",
+  "stockLabel": "Stock",
+  "minStockLabel": "Min stock",
+  "sellPriceLabel": "Sell price",
+  "buyPriceLabel": "Buy price (optional)",
+  "taxRateLabel": "Tax % (optional)",
+  "categoryLabel": "Category",
+  "noCategory": "No category",
+  "unitLabel": "Unit",
+  "batchLabel": "Batch (optional)",
+  "expiryDateLabel": "Expiry date (optional)",
+  "pickDateButton": "Pick date",
+  "imagePathLabel": "Image path (optional)",
+  "pickImageButton": "Choose image",
+  "clearButton": "Clear",
+  "activeLabel": "Active",
+  "inactiveBadge": "Inactive",
+  "lowStockBadge": "Low stock",
+  "noBarcodeLabel": "No barcode",
+  "barcodesSectionTitle": "Barcodes & Pack Sizes",
+  "barcodeLabel": "Barcode",
+  "packSizeLabel": "Pack size",
+  "barcodeLabelHint": "Label (e.g. Single, Box)",
+  "addBarcodeRow": "Add barcode",
+  "noProductsFound": "No matching products",
+  "itemsCountLabel": "{count} items",
+  "@itemsCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quickAddTitle": "Quick Add",
+  "newProductTitle": "New Product",
+  "editProductTitle": "Edit Product",
+  "saveButton": "SAVE",
+  "cancelButton": "Cancel",
+  "deleteButton": "Delete",
+  "confirmDeleteProductTitle": "Delete product?",
+  "confirmDeleteProductMessage": "Hide \"{name}\" from active products while keeping sales and stock history?",
+  "@confirmDeleteProductMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "alreadyExistsMessage": "Already exists",
+  "openExistingProductButton": "Open existing product",
+  "lookingUpBarcode": "Checking product name...",
+  "nameLabel": "Name",
+  "nameRequiredError": "Enter a product name",
+  "invalidSellPriceError": "Enter a valid sell price",
+  "invalidBuyPriceError": "Enter a valid buy price",
+  "invalidTaxError": "Enter a valid tax % (0-100)",
+  "invalidQuantityError": "Enter a valid quantity",
+  "invalidBarcodeError": "Enter a valid barcode",
+  "productSavedMessage": "Product saved",
+  "productDeletedMessage": "Product removed",
+  "newCategoryHint": "Category name",
+  "addCategoryButton": "Add",
+  "categoryExistsError": "Already exists",
+  "renameCategoryTitle": "Rename category",
+  "noCategoriesYet": "No categories yet",
+  "bulkScopeLabel": "Apply to",
+  "bulkAllActive": "All active products",
+  "bulkByCategory": "Category",
+  "bulkSelectedOnly": "Selected ({count})",
+  "@bulkSelectedOnly": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bulkModePercent": "Percent (%)",
+  "bulkModeFixed": "Fixed amount",
+  "bulkDirectionIncrease": "Increase (+)",
+  "bulkDirectionDecrease": "Decrease (-)",
+  "bulkValueLabel": "Value",
+  "bulkUpdateBuyPriceLabel": "Also update buy price",
+  "bulkApplyButton": "APPLY ({count})",
+  "@bulkApplyButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bulkUpdatedMessage": "Updated prices for {count} products",
+  "@bulkUpdatedMessage": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "exportCsvButton": "Export CSV",
+  "exportExcelButton": "Export Excel (.xlsx)",
+  "importFileButton": "Import CSV / Excel",
+  "importReportTitle": "Import Report",
+  "importedCountLabel": "Imported: {count}",
+  "@importedCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skippedDuplicatesLabel": "Skipped duplicates: {count}",
+  "@skippedDuplicatesLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skippedInvalidLabel": "Skipped invalid rows: {count}",
+  "@skippedInvalidLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "exportedSuccessMessage": "Exported to {path}",
+  "@exportedSuccessMessage": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "noSimilarProductsFound": "No similar duplicate products found.",
+  "keepThisProduct": "Keep this & merge",
+  "mergeConfirmTitle": "Merge duplicate products?",
+  "mergeConfirmMessage": "Move all barcodes, stock movements, and sales history from \"{source}\" into \"{target}\"?",
+  "@mergeConfirmMessage": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "mergedSuccessMessage": "Merged \"{source}\" into \"{target}\"",
+  "@mergedSuccessMessage": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "selectProductsTooltip": "Select for bulk edit",
+  "cameraScannerTitle": "Scan Barcode",
+
+  "sellScanHint": "Scan barcode or search (F1)",
+  "readyToScanTitle": "Ready to scan",
+  "readyToScanSubtitle": "Scan a barcode, scale label, or search by name.",
+  "holdAction": "HOLD (F2)",
+  "recallAction": "RECALL ({count})",
+  "@recallAction": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "discountAction": "DISCOUNT (F4)",
+  "customerAction": "CUSTOMER (F5)",
+  "payAction": "PAY (F9)",
+  "voidCartAction": "VOID",
+  "noteLabel": "Note",
+  "subtotalLabel": "Subtotal",
+  "discountLabel": "Discount",
+  "taxLabel": "Tax",
+  "totalLabel": "TOTAL",
+  "reprintLastReceipt": "Reprint last",
+  "zeroStockWarning": "Zero/low stock",
+  "belowCostWarning": "Below cost",
+  "priceOverrideTitle": "Override Price",
+  "weightInputTitle": "Enter Weight",
+  "weightKgLabel": "Weight (kg)",
+  "lineDiscountTitle": "Line Discount",
+  "saleDiscountTitle": "Sale Discount",
+  "adminPinRequiredTitle": "Admin PIN Required",
+  "enterAdminPinLabel": "Enter Admin PIN",
+  "invalidPinError": "Invalid PIN",
+  "discountExceedsRoleLimit": "Exceeds cashier discount limit. Enter Admin PIN.",
+  "heldSalesTitle": "Held Sales",
+  "resumeButton": "Resume",
+  "discardButton": "Discard",
+
+  "payTitle": "Pay",
+  "totalDueLabel": "Total Due",
+  "cashMethod": "CASH",
+  "cardMethod": "CARD",
+  "creditMethod": "CREDIT",
+  "splitMethod": "SPLIT",
+  "amountReceivedLabel": "Amount received",
+  "cashPaidLabel": "Cash paid",
+  "cardPaidLabel": "Card paid",
+  "creditAmountLabel": "Credit (on account)",
+  "changeLabel": "Change",
+  "confirmPayButton": "PAY & PRINT",
+  "savingLabel": "Saving...",
+  "creditRequiresCustomerError": "Attach a customer for credit sales",
+  "creditLimitExceededError": "Credit limit exceeded",
+  "insufficientPaymentError": "Payment does not cover total",
+  "saleCompletedNotice": "Sale {receipt} saved",
+  "@saleCompletedNotice": {
+    "placeholders": { "receipt": { "type": "String" } }
+  },
+  "salePrintFailedNotice": "Sale {receipt} saved, print failed: {error}",
+  "@salePrintFailedNotice": {
+    "placeholders": {
+      "receipt": { "type": "String" },
+      "error": { "type": "String" }
+    }
+  },
+  "reprintButton": "REPRINT",
+
+  "printerSettingsTitle": "Printer & Receipt Settings",
+  "printerConnectionLabel": "Printer connection",
+  "printerNone": "Off (No printer)",
+  "printerNetwork": "Network (TCP 9100)",
+  "printerDevicePath": "Device / Share path",
+  "printerIpLabel": "Printer IP",
+  "printerPortLabel": "Port",
+  "printerPathLabel": "Path (e.g. \\\\localhost\\POS80)",
+  "openDrawerOnCashLabel": "Open cash drawer on cash sales",
+  "receiptFooterLabel": "Receipt footer",
+  "receiptShowQrLabel": "Print QR code on receipt",
+  "testPrintButton": "TEST PRINT",
+  "openDrawerButton": "OPEN DRAWER",
+  "printSuccessNotice": "Sent to printer",
+
+  "returnsTitle": "Returns",
+  "findReceiptHint": "Enter or scan receipt #",
+  "findButton": "Find",
+  "saleNotFoundError": "Sale not found",
+  "refundCash": "Refund Cash",
+  "refundCredit": "Refund to Customer Credit",
+  "reasonLabel": "Reason",
+  "processReturnButton": "PROCESS RETURN",
+  "returnSavedMessage": "Return processed & stock restored",
+
+  "customersTitle": "Customers & Credit",
+  "addCustomerButton": "ADD CUSTOMER",
+  "phoneLabel": "Phone",
+  "creditLimitLabel": "Credit limit",
+  "balanceLabel": "Balance",
+  "owesFilter": "With balance only",
+  "recordPaymentButton": "PAY DEBT",
+  "statementButton": "Statement",
+  "printStatementButton": "Print statement",
+  "exportStatementButton": "Export statement",
+  "customerSavedMessage": "Customer saved",
+  "paymentRecordedMessage": "Payment recorded",
+
+  "suppliersTitle": "Suppliers & Purchases",
+  "addSupplierButton": "ADD SUPPLIER",
+  "newPurchaseButton": "NEW PURCHASE",
+  "reorderListButton": "REORDER LIST",
+  "supplierLabel": "Supplier",
+  "unitCostLabel": "Unit cost",
+  "payNowLabel": "Pay now",
+  "completePurchaseButton": "SAVE PURCHASE",
+  "purchaseSavedMessage": "Purchase saved & stock updated",
+
+  "stockControlTitle": "Stock Control",
+  "stockAdjustmentTab": "Adjust / Waste",
+  "stockCountTab": "Stock Count",
+  "expiryReportTab": "Expiry (7/30d)",
+  "wasteReason": "Waste / Damage",
+  "adjustmentReason": "Adjustment",
+  "countedQtyLabel": "Counted",
+  "expectedQtyLabel": "Expected",
+  "varianceLabel": "Variance",
+  "applyStockCountButton": "APPLY COUNT",
+  "stockUpdatedMessage": "Stock movements recorded",
+  "expiring7Days": "Expiring in 7 days",
+  "expiring30Days": "Expiring in 30 days",
+
+  "shiftsTitle": "Shifts & Cash",
+  "openShiftButton": "OPEN SHIFT",
+  "closeShiftButton": "CLOSE SHIFT",
+  "startingCashLabel": "Starting cash",
+  "countedCashLabel": "Counted cash",
+  "expectedCashLabel": "Expected cash",
+  "differenceLabel": "Difference",
+  "cashInButton": "Cash In",
+  "cashOutButton": "Cash Out",
+  "printZReportButton": "Print Z-Report",
+  "shiftOpenStatus": "Shift Open",
+  "shiftClosedStatus": "No Open Shift",
+
+  "reportsToday": "Today",
+  "reportsWeek": "7 Days",
+  "reportsMonth": "30 Days",
+  "totalSalesMetric": "Total Sales",
+  "estimatedProfitMetric": "Est. Profit",
+  "salesCountMetric": "Sales Count",
+  "avgBasketMetric": "Avg Basket",
+  "stockValueCostMetric": "Stock (Cost)",
+  "stockValueRetailMetric": "Stock (Retail)",
+  "customerDebtMetric": "Customer Debt",
+  "supplierDebtMetric": "Supplier Debt",
+  "topProductsTitle": "Top Products",
+  "slowProductsTitle": "Slow-Moving Products",
+  "paymentBreakdownTitle": "By Payment Method",
+  "exportPdfButton": "PDF",
+  "exportXlsxButton": "Excel",
+
+  "pinLoginTitle": "Cashier PIN Login",
+  "enterPinPrompt": "Enter 4+ digit PIN",
+  "loginButton": "UNLOCK",
+  "switchUserButton": "Switch User",
+  "lockScreenButton": "Lock POS",
+  "usersAndRolesTitle": "Users & Roles",
+  "addUserButton": "ADD USER",
+  "pinLabel": "PIN",
+  "roleLabel": "Role",
+  "permissionsLabel": "Permissions",
+  "backupRestoreTitle": "Backup & Restore",
+  "createBackupButton": "CREATE ENCRYPTED BACKUP",
+  "restoreBackupButton": "RESTORE ENCRYPTED BACKUP",
+  "backupPasswordLabel": "Encryption passphrase",
+  "backupReminderBanner": "No backup in the last 24 hours. Create a backup now.",
+  "backupCreatedNotice": "Encrypted backup saved",
+  "backupRestoredNotice": "Backup restored",
+
+  "syncTitle": "Sync & Owner API",
+  "syncNowButton": "SYNC NOW",
+  "syncServerUrlLabel": "Sync server URL",
+  "syncStatusSynced": "Synced",
+  "syncStatusPending": "Pending ({count})",
+  "@syncStatusPending": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "syncStatusError": "Sync Error",
+  "labelsTitle": "Barcode & Shelf Labels",
+  "printShelfLabelButton": "PRINT LABEL (80mm)",
+  "exportLabelsPdfButton": "EXPORT LABELS PDF",
+  "userGuideTitle": "Quick User Guide",
+  "userGuideBody": "1. SELL (Home): Scan barcode or search name (F1). Press F2 to hold, F3 to recall, F4 for discount, F5 for customer, F9 to pay.\n2. QUICK ADD: Unknown barcodes open Quick Add automatically and add straight to cart.\n3. RETURNS & SHIFTS: Open Admin More menu for Returns, Credit Book, Purchases, Stock Count, Shifts, Backup, and Sync.",
+  "scaleSettingsTitle": "Scale & Rounding Settings",
+  "scalePrefixLabel": "Scale barcode prefix",
+  "scaleModePrice": "Embedded price",
+  "scaleModeWeight": "Embedded weight (g)",
+  "roundingRuleLabel": "Rounding step (minor units, 0 = off)",
+  "returnPinLimitLabel": "Return PIN threshold (cents)",
+  "cashierDiscountLimitLabel": "Cashier max discount (%)",
+  "autoLockMinutesLabel": "Auto-lock idle minutes (0 = off)"
+}

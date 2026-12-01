@@ -1,0 +1,59 @@
+workflows:
+  ios-unsigned-test:
+    name: iOS Unsigned IPA (Sideloadly / AltStore testing)
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    environment:
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Get Flutter packages & generate localizations
+        script: |
+          flutter pub get
+          flutter gen-l10n
+      - name: Run Flutter analyzer & tests
+        script: |
+          flutter analyze
+          flutter test
+      - name: Build unsigned iOS app & package IPA
+        script: |
+          flutter build ios --release --no-codesign
+          mkdir -p build/ios/ipa/Payload
+          cp -r build/ios/iphoneos/Runner.app build/ios/ipa/Payload/
+          cd build/ios/ipa
+          zip -r ../../flutter_cashier_unsigned.ipa Payload
+    artifacts:
+      - build/flutter_cashier_unsigned.ipa
+
+  ios-signed-release:
+    name: iOS Signed IPA (Ad-Hoc / TestFlight)
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    integrations:
+      app_store_connect: codemagic
+    environment:
+      ios_signing:
+        distribution_type: ad_hoc # Change to app_store for TestFlight
+        bundle_identifier: com.example.flutterCashier
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Get Flutter packages & generate iOS config
+        script: |
+          flutter pub get
+          flutter gen-l10n
+          flutter build ios --config-only --release --no-codesign
+      - name: Set up code signing settings on Xcode project
+        script: xcode-project use-profiles
+      - name: Install CocoaPods
+        script: |
+          cd ios
+          pod install
+      - name: Build signed IPA
+        script: |
+          flutter build ipa --release \
+            --export-options-plist=/Users/builder/export_options.plist
+    artifacts:
+      - build/ios/ipa/*.ipa
