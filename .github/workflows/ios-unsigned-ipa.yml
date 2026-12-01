@@ -1,4 +1,4 @@
-name: Build iOS Unsigned IPA
+name: Build iOS IPA (TrollStore / Sideloading)
 
 on:
   push:
@@ -31,19 +31,26 @@ jobs:
       - name: Static analysis
         run: flutter analyze
 
-      - name: Build unsigned iOS app
+      - name: Build iOS app
         run: flutter build ios --release --no-codesign
 
-      - name: Package unsigned IPA
+      - name: Package IPA for TrollStore / Sideloading
         run: |
-          mkdir -p build/ios/ipa/Payload
-          cp -r build/ios/iphoneos/Runner.app build/ios/ipa/Payload/
-          cd build/ios/ipa
-          zip -r ../../flutter_cashier_unsigned.ipa Payload
+          if [ -f "ios/Runner/Runner.entitlements" ]; then
+            codesign --force --deep --sign - --entitlements ios/Runner/Runner.entitlements build/ios/iphoneos/Runner.app
+          else
+            codesign --force --deep --sign - build/ios/iphoneos/Runner.app
+          fi
+          cd build/ios/iphoneos
+          mkdir -p Payload
+          cp -R Runner.app Payload/
+          zip -qr FreshMiniMarketPOS.ipa Payload
+          mkdir -p ../ipa
+          cp FreshMiniMarketPOS.ipa ../ipa/
 
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
         with:
-          name: flutter_cashier_unsigned_ipa
-          path: build/flutter_cashier_unsigned.ipa
+          name: FreshMiniMarketPOS_ipa
+          path: build/ios/ipa/FreshMiniMarketPOS.ipa
           retention-days: 14

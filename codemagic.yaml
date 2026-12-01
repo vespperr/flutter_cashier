@@ -1,8 +1,8 @@
 workflows:
-  ios-unsigned-test:
-    name: iOS Unsigned IPA (Sideloadly / AltStore testing)
-    max_build_duration: 30
-    instance_type: mac_mini_m2
+  ios-release:
+    name: iOS Release Build
+    max_build_duration: 60
+    instance_type: mac_mini_m1
     triggering:
       events:
         - push
@@ -14,18 +14,27 @@ workflows:
       xcode: latest
       cocoapods: default
     scripts:
-      - name: Get Flutter packages & generate localizations
+      - name: Set up Flutter dependencies
         script: |
           flutter pub get
           flutter gen-l10n
-      - name: Run Flutter analyzer
-        script: flutter analyze
-      - name: Build unsigned iOS app & package IPA
+      - name: Build iOS App
         script: |
           flutter build ios --release --no-codesign
-          mkdir -p build/ios/ipa/Payload
-          cp -r build/ios/iphoneos/Runner.app build/ios/ipa/Payload/
-          cd build/ios/ipa
-          zip -r ../../flutter_cashier_unsigned.ipa Payload
+      - name: Package IPA for TrollStore / Sideloading
+        script: |
+          if [ -f "ios/Runner/Runner.entitlements" ]; then
+            codesign --force --deep --sign - --entitlements ios/Runner/Runner.entitlements build/ios/iphoneos/Runner.app
+          else
+            codesign --force --deep --sign - build/ios/iphoneos/Runner.app
+          fi
+
+          cd build/ios/iphoneos
+          mkdir -p Payload
+          cp -R Runner.app Payload/
+          zip -qr FreshMiniMarketPOS.ipa Payload
+          mkdir -p $CM_BUILD_DIR/build/ios/ipa
+          cp FreshMiniMarketPOS.ipa $CM_BUILD_DIR/build/ios/ipa/
     artifacts:
-      - build/flutter_cashier_unsigned.ipa
+      - build/ios/ipa/*.ipa
+      - build/ios/iphoneos/*.app
